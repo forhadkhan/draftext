@@ -1,0 +1,16 @@
+{
+  "name": "Browser Text Editor",
+  "short_name": "Editor",
+  "description": "An offline browser text editor.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1e1e1e",
+  "icons": [
+    {
+      "src": "https://f0rhad.github.io/assets/favicon.ico",
+      "sizes": "64x64",
+      "type": "image/x-icon"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Draftext",
+  "description": "A modern, lightweight, browser-based text editor with offline IndexedDB persistence, tabs, revision history, and static export support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
